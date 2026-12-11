@@ -14,7 +14,7 @@
   <ItemGroup>
     <PackageVersion
       Include="Microsoft.Build.Framework;Microsoft.Build.Utilities.Core"
-      Version="18.11.0"
+      Version="18.9.6"
     />
     <PackageVersion
       Include="
